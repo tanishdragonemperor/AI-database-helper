@@ -1,24 +1,21 @@
-# Student Success Copilot
+# AI Database helper
 
 ## Project Title
-Student Success Copilot
+Student Success Helping Agent
 
 ## Why I Built This
-After completing the Microsoft AI Agents for Beginners course, I built a simple student-support copilot that demonstrates core agentic ideas using only synthetic data.
+After completing the Microsoft AI Agents for Beginners course, I built a simple student-support agent that demonstrates core agentic ideas using only synthetic data.
 
 ## Data Safety
 This project uses 100% synthetic data. It does not include real student names, real student IDs, personal information, sensitive information, or private information.
 
-## What the Copilot Does
-The copilot helps analyze a synthetic student database. It can:
+## What the Agent Does
+The agent helps analyze a synthetic student database. It can:
 - Identify synthetic students who may need academic support
 - Summarize average performance by course
 - Recommend tutoring or advisor follow-up
 - Explain how the dataset works like a database
 - Show an audit log of the tools it used
-
-## How It Relates to the Microsoft Course
-The Microsoft AI Agents for Beginners course explains that agents use tools, knowledge, memory/state, and planning to take action instead of only generating text.
 
 This project applies those ideas:
 
@@ -60,10 +57,3 @@ The CSV behaves like a simple database table. The agent performs filtering, sort
 
 2. Start the app:
    streamlit run app.py
-
-## How to Submit
-Submit:
-- A screenshot of course completion
-- A public Streamlit app link or short screen recording
-- Example outputs from this app
-- The short explanation included in submission_explanation.txt
