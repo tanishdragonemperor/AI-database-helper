@@ -1,0 +1,35 @@
+Streamlit Cloud Deployment Steps
+
+1. Create a GitHub repository named:
+   course-aligned-student-support-agent
+
+2. Upload these files:
+   - app.py
+   - synthetic_student_database.csv
+   - requirements.txt
+   - README.md
+   - submission_explanation.txt
+
+3. Go to:
+   https://share.streamlit.io/
+
+4. Sign in with GitHub.
+
+5. Click "New app".
+
+6. Select:
+   Repository: course-aligned-student-support-agent
+   Branch: main
+   Main file path: app.py
+
+7. Click Deploy.
+
+8. Copy the public app URL and submit it as your working copilot app link.
+
+Video Demo Script
+
+Hi, this is my Student Success Copilot. I built this after completing the Microsoft AI Agents for Beginners course. The project uses only synthetic student data, so there is no PII or sensitive information.
+
+The copilot reads a structured CSV dataset that works like a database table. I can ask it questions such as, "Which synthetic students are at risk?" The copilot plans which tools to use, retrieves matching records from the dataset, and recommends support actions like tutoring or advisor follow-up.
+
+This demonstrates agentic concepts from the course, including tool use, planning, retrieval from an external data source, and trustworthy AI guardrails. It also relates to databases because the copilot filters, sorts, groups, and aggregates structured records before producing a response.

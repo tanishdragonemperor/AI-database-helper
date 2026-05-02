@@ -1,0 +1,21 @@
+student_id,student_label,course,attendance_percent,assignment_avg,quiz_avg,project_score,overall_score,last_activity_days_ago
+SYN-001,Student Alpha,AI Fundamentals,59,70,86,53,67.2,2
+SYN-002,Student Beta,Cybersecurity,56,68,82,53,65.5,16
+SYN-003,Student Gamma,Data Structures,52,50,72,76,65.9,2
+SYN-004,Student Delta,Data Structures,55,80,72,53,67.2,18
+SYN-005,Student Epsilon,Database Systems,64,85,85,87,85.8,1
+SYN-006,Student Zeta,Cybersecurity,87,70,48,64,62.1,1
+SYN-007,Student Eta,Cybersecurity,58,63,71,59,63.4,17
+SYN-008,Student Theta,Database Systems,86,64,80,93,79.6,5
+SYN-009,Student Iota,Database Systems,87,81,85,62,74.4,11
+SYN-010,Student Kappa,Database Systems,85,90,49,86,78.2,1
+SYN-011,Student Lambda,Cybersecurity,63,76,88,84,82.2,13
+SYN-012,Student Mu,AI Fundamentals,79,82,74,73,76.4,9
+SYN-013,Student Nu,Data Structures,61,89,94,65,80.7,2
+SYN-014,Student Xi,Cybersecurity,69,78,76,71,74.7,14
+SYN-015,Student Omicron,AI Fundamentals,88,49,52,82,63.0,13
+SYN-016,Student Pi,Data Structures,98,66,54,81,69.0,13
+SYN-017,Student Rho,Database Systems,92,49,93,85,74.4,18
+SYN-018,Student Sigma,AI Fundamentals,71,89,67,88,83.1,15
+SYN-019,Student Tau,Cybersecurity,79,49,98,55,63.6,8
+SYN-020,Student Upsilon,Web Development,94,87,49,53,63.9,9

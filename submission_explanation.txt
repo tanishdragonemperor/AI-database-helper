@@ -1,0 +1,23 @@
+Short Submission Explanation
+
+My project is called Student Success Copilot. I built it after completing the Microsoft AI Agents for Beginners course to demonstrate agentic concepts such as tool use, planning, retrieval, and trustworthy AI.
+
+The copilot uses only synthetic student data. It does not include real names, real student IDs, personal information, sensitive information, or private information.
+
+The copilot's environment is a structured synthetic student database stored as a CSV file. The copilot has multiple tools: one tool explains the database schema, one retrieves at-risk student records, one summarizes course-level performance, and one recommends support actions. A simple planner decides which tools to run based on the user's natural-language question.
+
+This relates to data and databases because the CSV works like a database table. The copilot performs database-style operations such as filtering, sorting, grouping, aggregation, and record retrieval. It then converts those retrieved results into a plain-English response.
+
+Example Output 1:
+Question: Which synthetic students are at risk and what support should we recommend?
+Answer: The copilot finds synthetic records with low overall scores, low attendance, or inactivity. It recommends tutoring, advisor check-ins, and weekly progress tracking.
+
+Example Output 2:
+Question: Show course average performance.
+Answer: The copilot groups the synthetic database by course, calculates average scores and attendance, and identifies the weakest and strongest courses.
+
+Example Output 3:
+Question: How does this relate to databases?
+Answer: The copilot reads a structured table, retrieves records, calculates summaries, and produces grounded recommendations from the data.
+
+The project also includes a tool-use audit log so the user can see which tools were called. This supports transparency and trustworthy AI.
